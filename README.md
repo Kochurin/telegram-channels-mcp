@@ -14,6 +14,7 @@
   <img src="https://img.shields.io/badge/python-3.10%2B-3776AB" alt="Python 3.10+">
   <img src="https://img.shields.io/badge/MCP-server-111111" alt="MCP server">
   <a href="https://github.com/Kochurin/telegram-channels-mcp/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-9b9b9f" alt="MIT"></a>
+  <a href="https://glama.ai/mcp/servers/Kochurin/telegram-channels-mcp"><img src="https://glama.ai/mcp/servers/Kochurin/telegram-channels-mcp/badges/score.svg" alt="Kochurin/telegram-channels-mcp MCP server"></a>
 </p>
 
 ---
@@ -143,7 +144,7 @@ MCP-сервер, через который Claude работает с ваши�
 
 Установка: получите `api_id` и `api_hash` на [my.telegram.org/apps](https://my.telegram.org/apps), выполните команду `login` из раздела [Install](#install) и введите номер и код в своём терминале. Потом одна команда `claude mcp add` для Claude Code или блок JSON для Claude Desktop
 
-Если Telegram в России тормозит или не грузит медиа, помогут [бесплатные MTProto-прокси](https://github.com/Kochurin/telegram-mtproto-proxy). Для остального интернета, в том числе на мобильном с белыми списками, есть [@SkyrimVPN_bot](https://t.me/SkyrimVPN_bot?start=gitmcp), первые 3 дня бесплатно · [сайт](https://skyrim.connecto.lol/?utm_source=gitmcp)
+Если Telegram в России тормозит или не грузит медиа, помогут [бесплатные MTProto-прокси](https://github.com/Kochurin/telegram-mtproto-proxy). Для остального интернета, в том числе на мобильном с белыми списками, есть [@SkyrimVPN_bot](https://t.me/SkyrimVPN_bot?start=gitmcp), первые 3 дня бесплатно · [сайт](https://skyrim.connecto.click/?utm_source=gitmcp)
 
 ## Other projects
 
